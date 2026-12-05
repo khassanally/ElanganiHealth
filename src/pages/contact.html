@@ -1,0 +1,72 @@
+<header class="page-hero">
+  <div class="wrap">
+    <ul class="crumbs"><li><a href="index.html">Home</a></li><li>Contact</li></ul>
+    <p class="kicker">Contact</p>
+    <h1>Make an enquiry</h1>
+    <p class="lede">Talk to the private office about an appointment, a referral or a fee. For anything urgent, use NHS 111 or 999 rather than this form.</p>
+  </div>
+</header>
+<section class="section">
+  <div class="wrap contact-grid">
+    <div>
+      <form id="enquiry" class="form">
+        <div class="form-row">
+          <label>Full name
+            <input name="name" autocomplete="name" required>
+          </label>
+          <label>Telephone
+            <input name="phone" type="tel" autocomplete="tel" required>
+          </label>
+        </div>
+        <label>Email
+          <input name="email" type="email" autocomplete="email" required>
+        </label>
+        <div class="form-row">
+          <label>I am
+            <select name="role" required>
+              <option value="">Please choose</option>
+              <option>A patient, or contacting for myself</option>
+              <option>A relative or carer</option>
+              <option>A GP or NHS referrer</option>
+              <option>A solicitor or instructing party</option>
+              <option>Booking a course</option>
+            </select>
+          </label>
+          <label>Service
+            <select name="service" required>
+              <option value="">Please choose</option>
+              <option>Mood disorders</option>
+              <option>Memory assessment</option>
+              <option>Psychological therapy</option>
+              <option>Interventional psychiatry</option>
+              <option>Medicolegal report</option>
+              <option>Not sure</option>
+              <option>Course: trauma informed care</option>
+              <option>Course: teaching of rTMS</option>
+            </select>
+          </label>
+        </div>
+        <label>Message
+          <textarea name="message" required></textarea>
+        </label>
+        <p class="muted">Please do not include full clinical histories you would not want held on this computer. The form does not send your message anywhere.</p>
+        <button class="btn btn-primary" type="submit">Submit enquiry</button>
+      </form>
+      <div id="enquiry-done" class="success" hidden>
+        <h2>Thank you</h2>
+        <p>This is a demonstration form. Your message has stayed in this browser and has not been sent. The email address and telephone number on this site are not monitored.</p>
+      </div>
+    </div>
+    <aside>
+      <h2>Private office</h2>
+      <p>Grove House Consulting Rooms<br>Harrow, London</p>
+      <p>Monday to Friday, 8.30am to 5.30pm</p>
+      <p><strong>Enquiries</strong><br><a href="tel:+442079460912">020 7946 0912</a><br><a href="mailto:private.enquiries@harrowmht.example">private.enquiries@harrowmht.example</a></p>
+      <p><strong>Referrals</strong><br><a href="tel:+442079460913">020 7946 0913</a><br><a href="mailto:private.referrals@harrowmht.example">private.referrals@harrowmht.example</a></p>
+      <p><strong>Feedback</strong><br><a href="tel:+442079460914">020 7946 0914</a><br><a href="mailto:feedback@harrowmht.example">feedback@harrowmht.example</a></p>
+      <div class="crisis">
+        <p>Immediate danger: call 999. Urgent mental health advice: NHS 111. Samaritans: 116 123.</p>
+      </div>
+    </aside>
+  </div>
+</section>
