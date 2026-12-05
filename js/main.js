@@ -89,7 +89,7 @@
     if (field) field.focus();
     gate.addEventListener("submit", function (event) {
       event.preventDefault();
-      if (field && field.value === "Harrow") {
+      if (field && field.value === "Elangani") {
         try { localStorage.setItem("hmht-gate", "1"); } catch (err) {}
         document.documentElement.classList.add("unlocked");
       } else if (error) {

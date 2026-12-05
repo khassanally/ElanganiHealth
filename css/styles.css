@@ -112,7 +112,7 @@ li + li { margin-top: 0.35rem; }
 .brand-name {
   display: block;
   font-family: var(--serif);
-  font-size: 1.85rem;
+  font-size: 1.65rem;
   line-height: 1;
   color: var(--navy);
   letter-spacing: -0.03em;
